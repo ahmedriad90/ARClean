@@ -1,0 +1,7 @@
+2.2
+md5=a5a348a5d5bb688cfc1083a8f5eb1568
+- New look: dark glass, square corners, ring gauges
+- Crash logs are now really deleted
+- Honest RAM numbers: cache before and after
+- Progress bar follows the real cleaning steps
+- Settings saved to flash; update check added
