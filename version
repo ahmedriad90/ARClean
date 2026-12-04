@@ -1,0 +1,7 @@
+2.3
+md5=ce44a251bb030db11573e4b9996060a4
+- Plugin icon (plugin.png) and "by ahmed riad" description
+- Works on Python 2.7 and 3, and on 720p screens
+- Fixed the bullet text and sync on Python 2
+- Square dark glass look, ring gauges, update check
+- Crash logs deleted, honest RAM numbers, real progress
